@@ -1,0 +1,78 @@
+📧 rahulkumar@email.com
+📱 +91 9876543210
+🔗 GitHub: github.com/rahulkumar
+🔗 LinkedIn: linkedin.com/in/rahulkumar
+
+Career Objective
+
+Motivated Artificial Intelligence and Machine Learning student with strong knowledge of Python, Machine Learning, Deep Learning, and Natural Language Processing. Seeking opportunities to apply AI skills in real-world projects and contribute to innovative solutions.
+
+Education
+
+Bachelor of Engineering (B.E.) – Artificial Intelligence & Machine Learning
+XYZ Engineering College
+2023 – 2027
+
+CGPA: 8.5/10
+
+Technical Skills
+Programming Languages
+Python
+Java
+C++
+Databases
+SQL
+MySQL
+AI/ML Technologies
+Machine Learning
+Deep Learning
+Natural Language Processing (NLP)
+Computer Vision
+Libraries & Frameworks
+NumPy
+Pandas
+Scikit-learn
+TensorFlow
+PyTorch
+Tools
+Git
+GitHub
+Jupyter Notebook
+VS Code
+Projects
+Resume Analyzer using AI
+Developed a Python application to analyze resumes.
+Extracted text from PDF resumes.
+Identified skills and generated recommendations.
+Technologies: Python, PyPDF, NLP
+Student Performance Prediction
+Built a machine learning model to predict student performance.
+Performed data preprocessing and feature engineering.
+Achieved 85% prediction accuracy.
+Technologies: Python, Scikit-learn, Pandas
+Chatbot for College Queries
+Developed a chatbot to answer student questions.
+Used Natural Language Processing techniques.
+Technologies: Python, NLP
+Certifications
+Machine Learning Certification
+Python Programming Certification
+Data Science Fundamentals
+Achievements
+Completed 3 AI/ML projects.
+Participated in Hackathon 2025.
+Solved 200+ coding problems.
+Soft Skills
+Problem Solving
+Teamwork
+Communication
+Critical Thinking
+Languages
+English
+Hindi
+Telugu
+Interests
+Artificial Intelligence
+Data Science
+Generative AI
+AI Agents
